@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Joanna Kołek. Portfolio i oferta współpracy UGC</title>
+<meta name="description" content="Joanna Kołek. Współpraca UGC, składy kosmetyków bez lania wody, beauty, lifestyle i TikTok Shop. Portfolio filmów i oferta dla marek.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fdf6f8; --bg2:#fbeef3; --ink:#2a1220; --muted:#7a5a68;
+  --card:#ffffff; --line:#f0d7e1; --pink:#e91e7f; --pink-deep:#c40f68;
+  --violet:#7b2ff7; --gold:#c9973f; --plum:#1d0a16; --plum2:#33102a;
+  --chip:#fde7f1; --shadow:0 18px 45px rgba(196,15,104,.13);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#160811; --bg2:#1f0c19; --ink:#fbeef5; --muted:#c9a3b6;
+    --card:#27101f; --line:#45203a; --chip:#3a1730;
+    --shadow:0 18px 45px rgba(0,0,0,.45);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Manrope",system-ui,sans-serif; line-height:1.55;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.05;margin:0}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--pink)}
+section{padding:64px 0}
+.sec-head{max-width:720px;margin-bottom:30px}
+.sec-head h2{font-size:clamp(2rem,5vw,3.1rem);margin:.35rem 0 .5rem}
+.sec-head p{color:var(--muted);margin:0;font-size:1.02rem}
+
+/* nawigacja */
+nav{
+  position:sticky;top:0;z-index:50;
+  background:color-mix(in srgb, var(--plum) 92%, transparent);
+  backdrop-filter:blur(10px); color:#fdeef6;
+}
+.nav-in{display:flex;align-items:center;gap:18px;min-height:58px}
+.brand{font-family:"Cormorant Garamond",serif;font-size:1.45rem;font-weight:700;text-decoration:none;white-space:nowrap}
+.brand em{color:#ff5fa8;font-style:italic}
+.nav-links{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.nav-links a{text-decoration:none;font-weight:700;font-size:.9rem;padding:10px 12px;border-radius:999px}
+.nav-links a:hover{background:rgba(255,255,255,.12)}
+.nav-cta{background:var(--pink);color:#fff!important}
+.nav-cta:hover{background:var(--pink-deep)!important}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 480px at 85% -10%, rgba(123,47,247,.5), transparent 60%),
+    radial-gradient(700px 420px at -10% 110%, rgba(233,30,127,.45), transparent 60%),
+    linear-gradient(150deg,var(--plum2),var(--plum) 65%);
+  color:#fdf2f7; padding:70px 0 0; overflow:hidden; position:relative;
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center}
+.hero .eyebrow{color:#ffb3d4}
+.hero h1{font-size:clamp(3rem,8vw,5.4rem);font-weight:600;margin:.4rem 0 .2rem}
+.hero h1 em{color:#ff5fa8}
+.hero .role{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(1.35rem,3vw,1.8rem);color:#f3c9dc;margin:0 0 16px}
+.hero p.lead{color:#efd7e4;max-width:56ch;margin:0 0 22px;font-size:1.06rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chip{border:1px solid rgba(255,179,212,.45);color:#ffd9ea;border-radius:999px;padding:7px 14px;font-size:.85rem;font-weight:700}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;
+  padding:14px 24px;border-radius:999px;min-height:48px;font-size:.98rem;
+  transition:transform .15s ease, background .15s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-pink{background:var(--pink);color:#fff}
+.btn-pink:hover{background:var(--pink-deep)}
+.btn-ghost{border:1.5px solid rgba(255,217,234,.6);color:#ffe9f3}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* karta wizytówka w hero */
+.portrait{
+  position:relative;border-radius:28px;padding:34px 30px;
+  background:linear-gradient(165deg,rgba(255,255,255,.14),rgba(255,255,255,.04));
+  border:1px solid rgba(255,179,212,.35);
+}
+.portrait .monogram{
+  font-family:"Cormorant Garamond",serif;font-size:5.2rem;line-height:1;font-weight:600;
+  background:linear-gradient(120deg,#ffd9ea,#ff5fa8 55%,#c9a0ff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.portrait h3{font-size:1.7rem;margin:10px 0 4px}
+.portrait p{color:#efd7e4;margin:0 0 18px;font-size:.97rem}
+.socials{display:grid;gap:9px}
+.socials a{
+  display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;
+  background:rgba(0,0,0,.28);border:1px solid rgba(255,179,212,.25);
+  border-radius:14px;padding:11px 14px;min-height:46px;font-size:.94rem;
+}
+.socials a:hover{background:rgba(0,0,0,.45)}
+.socials svg{width:19px;height:19px;flex:none}
+.socials .handle{margin-left:auto;color:#f3a9cb;font-weight:600;font-size:.86rem;text-align:right}
+
+/* statystyki */
+.stats{
+  margin-top:56px;border-top:1px solid rgba(255,179,212,.25);
+  display:grid;grid-template-columns:repeat(3,1fr);
+}
+.stat{padding:24px 18px 30px;text-align:center}
+.stat + .stat{border-left:1px solid rgba(255,179,212,.18)}
+.stat b{display:block;font-family:"Cormorant Garamond",serif;font-size:clamp(1.9rem,4.5vw,2.7rem);font-weight:700;color:#fff;line-height:1.1}
+.stat span{display:block;color:#f0c3d9;font-size:.88rem;font-weight:600;margin-top:3px}
+.stat small{display:block;color:#c99bb4;font-size:.76rem;margin-top:2px}
+
+/* filmy */
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:26px}
+.filters button{
+  font:inherit;font-weight:800;font-size:.92rem;cursor:pointer;
+  border:1.5px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:999px;padding:11px 20px;min-height:44px;
+}
+.filters button[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.film{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+}
+.film[hidden]{display:none}
+.cover{
+  position:relative;aspect-ratio:9/12;display:flex;flex-direction:column;justify-content:flex-end;
+  padding:18px;color:#fff;text-decoration:none;overflow:hidden;
+}
+.cover::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(320px 220px at 85% 8%, rgba(255,255,255,.35), transparent 60%),
+    radial-gradient(260px 260px at 8% 95%, rgba(0,0,0,.35), transparent 65%);
+}
+.cover .art{position:absolute;top:16px;right:16px;width:74px;height:74px;opacity:.92}
+.cover .rank{
+  position:absolute;top:14px;left:16px;font-family:"Cormorant Garamond",serif;
+  font-size:2rem;font-weight:700;line-height:1;text-shadow:0 2px 14px rgba(0,0,0,.35);
+}
+.cover .plat{
+  position:relative;align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:.16em;
+  text-transform:uppercase;background:rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.35);
+  padding:5px 11px;border-radius:999px;margin-bottom:10px;
+}
+.cover .word{
+  position:relative;font-family:"Cormorant Garamond",serif;font-style:italic;
+  font-size:1.85rem;line-height:1.08;font-weight:600;text-shadow:0 2px 16px rgba(0,0,0,.4);
+}
+.play{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-58%);
+  width:64px;height:64px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.94);color:var(--pink-deep);
+  box-shadow:0 12px 30px rgba(0,0,0,.35);transition:transform .15s ease;
+}
+.cover:hover .play{transform:translate(-50%,-58%) scale(1.08)}
+.play svg{width:26px;height:26px;margin-left:3px}
+.c1{background:linear-gradient(160deg,#8e2de2,#e91e7f)}
+.c2{background:linear-gradient(160deg,#c40f68,#7b2ff7)}
+.c3{background:linear-gradient(160deg,#5b1a86,#c9973f)}
+.c4{background:linear-gradient(160deg,#e91e7f,#ff8a5c)}
+.c5{background:linear-gradient(160deg,#241033,#7b2ff7)}
+.c6{background:linear-gradient(160deg,#a4136e,#241033)}
+.c7{background:linear-gradient(160deg,#7b2ff7,#e91e7f)}
+.c8{background:linear-gradient(160deg,#33102a,#c9973f)}
+.c9{background:linear-gradient(160deg,#ff8a5c,#c40f68)}
+.c10{background:linear-gradient(160deg,#4a0e4e,#e91e7f)}
+.film-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+.film-body h3{font-size:1.32rem;font-weight:600}
+.views{font-weight:800;color:var(--pink-deep);font-size:.95rem}
+@media (prefers-color-scheme: dark){ .views{color:#ff7fb8} }
+.views small{color:var(--muted);font-weight:600}
+.film-links{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:8px}
+.watch{
+  display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-weight:800;font-size:.9rem;
+  background:var(--chip);color:var(--pink-deep);border-radius:999px;padding:10px 16px;min-height:42px;
+}
+@media (prefers-color-scheme: dark){ .watch{color:#ffb3d4} }
+.watch:hover{background:var(--pink);color:#fff}
+.embed-box{position:relative;aspect-ratio:9/12;background:#1d0a16}
+.embed-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.note{color:var(--muted);font-size:.9rem;margin-top:22px;max-width:75ch}
+
+/* oferta */
+.offer{background:var(--bg2)}
+.offer-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+.formats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.format{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.format .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:13px;
+  background:linear-gradient(140deg,var(--pink),var(--violet));color:#fff;
+}
+.format .ico svg{width:23px;height:23px}
+.format h3{font-size:1.42rem;margin-bottom:5px}
+.format p{margin:0;color:var(--muted);font-size:.95rem}
+.rules{
+  border-radius:24px;padding:30px;color:#fdf2f7;
+  background:
+    radial-gradient(420px 260px at 90% 0%, rgba(123,47,247,.55), transparent 60%),
+    linear-gradient(160deg,var(--plum2),var(--plum));
+}
+.rules h3{font-size:1.9rem;margin-bottom:6px}
+.rules .price{font-family:"Cormorant Garamond",serif;font-size:3rem;font-weight:700;line-height:1.05;color:#ff8fbe}
+.rules .price small{font-size:1.15rem;color:#f3c9dc;font-family:"Manrope",sans-serif;font-weight:700}
+.rules ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:11px}
+.rules li{display:flex;gap:11px;align-items:flex-start;font-size:.98rem;color:#f6e2ee}
+.rules li svg{width:19px;height:19px;flex:none;color:#ff8fbe;margin-top:2px}
+
+/* kroki */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{border-top:3px solid var(--pink);padding-top:16px}
+.step b{font-family:"Cormorant Garamond",serif;font-size:2.1rem;color:var(--pink);line-height:1}
+.step h3{font-size:1.4rem;margin:7px 0 5px}
+.step p{margin:0;color:var(--muted);font-size:.95rem}
+
+/* kontakt */
+.contact{
+  background:
+    radial-gradient(800px 420px at 15% 0%, rgba(233,30,127,.4), transparent 60%),
+    radial-gradient(700px 420px at 95% 110%, rgba(123,47,247,.45), transparent 60%),
+    linear-gradient(150deg,var(--plum2),var(--plum) 65%);
+  color:#fdf2f7;text-align:center;
+}
+.contact h2{font-size:clamp(2.3rem,6vw,3.8rem);margin:.35rem 0 .6rem}
+.contact h2 em{color:#ff5fa8}
+.contact p{color:#efd7e4;max-width:58ch;margin:0 auto 28px}
+.contact .cta-row{justify-content:center}
+footer{background:var(--plum);color:#c99bb4;padding:26px 0 calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-size:.88rem}
+.foot-in{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;justify-content:space-between}
+footer a{color:#ffb3d4;font-weight:700}
+
+@media (max-width:980px){
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+  section{padding:48px 0}
+  .hero{padding-top:48px}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .offer-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr);gap:14px}
+  .stats{grid-template-columns:1fr}
+  .stat{padding:16px 10px}
+  .stat + .stat{border-left:0;border-top:1px solid rgba(255,179,212,.18)}
+  .nav-links a{padding:10px 8px;font-size:.85rem}
+  .brand{font-size:1.25rem}
+}
+@media (max-width:460px){
+  .formats{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .cover .word{font-size:1.4rem}
+  .cover .art{width:54px;height:54px}
+  .play{width:54px;height:54px}
+  .film-body h3{font-size:1.15rem}
+  .nav-links a:not(.nav-cta){display:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="#gora">Joanna <em>Kołek</em></a>
+    <div class="nav-links">
+      <a href="#filmy">Filmy</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#wspolpraca">Współpraca</a>
+      <a class="nav-cta" href="#kontakt">Kontakt</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="gora">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Współpraca UGC • Gdańsk • Polska</p>
+        <h1>Joanna <em>Kołek</em></h1>
+        <p class="role">Składy kosmetyków bez lania wody</p>
+        <p class="lead">Tworzę filmy beauty po polsku: szczere testy produktów, analizę składów krok po kroku i codzienność, która buduje zaufanie. Publikuję na Facebooku, Instagramie i TikToku, także w TikTok Shop.</p>
+        <div class="chips">
+          <span class="chip">Beauty i pielęgnacja</span>
+          <span class="chip">Analiza składów INCI</span>
+          <span class="chip">Lifestyle i codzienność</span>
+          <span class="chip">TikTok Shop</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-pink" href="mailto:dzoana937@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            Napisz do mnie
+          </a>
+          <a class="btn btn-ghost" href="https://drive.google.com/file/d/1x-9tSPuzdErCo0aYVETZCSDBmCEZAd6W/view?usp=drivesdk" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+            Portfolio PDF
+          </a>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="monogram" aria-hidden="true">JK</div>
+        <h3>Twórczyni UGC i analityczka składów kosmetyków</h3>
+        <p>Stylistka paznokci z wykształcenia. Testuję produkty na własnej skórze i mówię wprost, co działa, a co jest tylko marketingiem.</p>
+        <div class="socials">
+          <a href="https://facebook.com/goworkBIT" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            Facebook <span class="handle">goworkBIT</span>
+          </a>
+          <a href="https://www.instagram.com/modaurodadzoana/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            Instagram <span class="handle">@modaurodadzoana</span>
+          </a>
+          <a href="https://www.tiktok.com/@sloneczko284" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 5.8a4.8 4.8 0 0 1-3.5-4.6H12.6v13.9a2.9 2.9 0 1 1-2-2.7V8.7a6.4 6.4 0 1 0 5.5 6.3V8.3a8.2 8.2 0 0 0 4.7 1.5V6.3c-.4 0-.8-.2-1.2-.5z"/></svg>
+            TikTok <span class="handle">@sloneczko284</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>9,1 mln</b><span>wyświetleń na Facebooku w 28 dni</span><small>dane z 11 grudnia 2026</small></div>
+      <div class="stat"><b>622 tys.</b><span>wyświetleń na Instagramie</span><small>listopad 2026</small></div>
+      <div class="stat"><b>527,7 tys.</b><span>wyświetleń na TikToku w 28 dni</span><small>dane z 11 grudnia 2026</small></div>
+    </div>
+  </div>
+</header>
+
+<section id="filmy">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Portfolio filmów</p>
+      <h2>10 filmów z największym zasięgiem</h2>
+      <p>Wybrane filmy z Instagrama, TikToka i Facebooka. Filmy z Instagrama odtworzysz prosto na tej stronie, pozostałe otworzą się w oryginale po kliknięciu.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filtruj filmy według platformy">
+      <button type="button" data-filter="all" aria-pressed="true">Wszystkie</button>
+      <button type="button" data-filter="instagram" aria-pressed="false">Instagram</button>
+      <button type="button" data-filter="tiktok" aria-pressed="false">TikTok</button>
+      <button type="button" data-filter="facebook" aria-pressed="false">Facebook</button>
+    </div>
+
+    <div class="grid" id="filmGrid"></div>
+
+    <p class="note">Liczby wyświetleń podaję tam, gdzie platforma je udostępnia. Stan na 16 grudnia 2026. Przy filmach z Facebooka liczby nie są dostępne w panelu, więc ich nie zgaduję.</p>
+  </div>
+</section>
+
+<section class="offer" id="oferta">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Oferta dla marek</p>
+      <h2>Co mogę nagrać dla Twojej marki</h2>
+      <p>Każdy film powstaje po polsku, w moim stylu: konkretnie, szczerze i z pokazaniem produktu w użyciu.</p>
+    </div>
+    <div class="offer-grid">
+      <div class="formats">
+        <div class="format">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3" fill="currentColor" stroke="none"/></svg></div>
+          <h3>Film UGC po polsku</h3>
+          <p>Krótki film gotowy do publikacji na profilu marki albo do kampanii reklamowej.</p>
+        </div>
+        <div class="format">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+          <h3>Rolka na moje kanały</h3>
+          <p>Publikacja na Facebooku, Instagramie albo TikToku, w tym materiał do TikTok Shop.</p>
+        </div>
+        <div class="format">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3"/><path d="M7.5 15h9"/></svg></div>
+          <h3>Analiza składu</h3>
+          <p>Rozkładam skład INCI na czynniki pierwsze i tłumaczę go prostym językiem.</p>
+        </div>
+        <div class="format">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div>
+          <h3>Test krok po kroku</h3>
+          <p>Pokazuję użycie produktu na żywo: aplikację, efekt od razu i po czasie.</p>
+        </div>
+      </div>
+
+      <aside class="rules">
+        <h3>Zasady współpracy</h3>
+        <div class="price">500 zł <small>stawka robocza za film</small></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Płatne współprace w niszy beauty, minimum 400 zł.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Prawa do wykorzystania materiału w reklamie ustalamy i wyceniamy osobno.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Nie przyjmuję barteru w zamian za film.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Nie prowadzę transmisji na żywo.</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Finalną wycenę potwierdzam po briefie, przed nagraniem.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="wspolpraca">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Jak wygląda współpraca</p>
+      <h2>Prosto i bez niespodzianek</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Wiadomość i brief</h3><p>Piszesz, jaki produkt i jaki efekt ma dać film. Odpowiadam z wyceną i terminem.</p></div>
+      <div class="step"><b>2</b><h3>Test produktu</h3><p>Sprawdzam produkt i jego skład, potem układam scenariusz w moim stylu.</p></div>
+      <div class="step"><b>3</b><h3>Nagranie i montaż</h3><p>Nagrywam film po polsku, z napisami i pokazaniem użycia krok po kroku.</p></div>
+      <div class="step"><b>4</b><h3>Publikacja</h3><p>Film trafia na wybrany kanał albo do Ciebie jako materiał UGC, zgodnie z ustaleniami.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap">
+    <p class="eyebrow" style="color:#ffb3d4">Kontakt</p>
+    <h2>Masz produkt, który warto <em>pokazać szczerze?</em></h2>
+    <p>Napisz do mnie z krótkim opisem produktu i tego, co ma osiągnąć film. Wrócę z wyceną i propozycją terminu.</p>
+    <div class="cta-row">
+      <a class="btn btn-pink" href="mailto:dzoana937@gmail.com?subject=Wsp%C3%B3%C5%82praca%20UGC">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        dzoana937@gmail.com
+      </a>
+      <a class="btn btn-ghost" href="https://drive.google.com/file/d/1x-9tSPuzdErCo0aYVETZCSDBmCEZAd6W/view?usp=drivesdk" target="_blank" rel="noopener">Portfolio PDF</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>Joanna Kołek • Współpraca UGC • Beauty, lifestyle i codzienność</span>
+    <span>
+      <a href="https://facebook.com/goworkBIT" target="_blank" rel="noopener">Facebook</a> •
+      <a href="https://www.instagram.com/modaurodadzoana/" target="_blank" rel="noopener">Instagram</a> •
+      <a href="https://www.tiktok.com/@sloneczko284" target="_blank" rel="noopener">TikTok</a>
+    </span>
+  </div>
+</footer>
+
+<script>
+var FILMS = [
+  {platform:"instagram", label:"Instagram", title:"Henna żelowa Delia Cosmetics na brwi", word:"Henna na brwi", views:"113 868", unit:"wyświetleń", url:"https://www.instagram.com/reel/Dgpm3CIuCU0/", embed:"https://www.instagram.com/reel/Dgpm3CIuCU0/embed/", art:"brow"},
+  {platform:"instagram", label:"Instagram", title:"Colostrobaza 5 procent w teście", word:"Colostrobaza", views:"110 338", unit:"wyświetleń", url:"https://www.instagram.com/reel/DgA4UWesFk4/", embed:"https://www.instagram.com/reel/DgA4UWesFk4/embed/", art:"jar"},
+  {platform:"instagram", label:"Instagram", title:"Korekta tintu do brwi kredką", word:"Tint do brwi", views:"94 737", unit:"wyświetleń", url:"https://www.instagram.com/reel/DfmArtdx0r6/", embed:"https://www.instagram.com/reel/DfmArtdx0r6/embed/", art:"pencil"},
+  {platform:"instagram", label:"Instagram", title:"Niacynobaza 25 procent na skórze i zmywanie po godzinie", word:"Niacynobaza", views:"72 468", unit:"wyświetleń", url:"https://www.instagram.com/reel/DgDaCBxu__9/", embed:"https://www.instagram.com/reel/DgDaCBxu__9/embed/", art:"drop"},
+  {platform:"tiktok", label:"TikTok", title:"Elektryczne podgrzewacze do dłoni AddToGo", word:"Podgrzewacze do dłoni", views:"13 700", unit:"odtworzeń", url:"https://www.tiktok.com/@sloneczko284/video/7719524742759255318", art:"hand"},
+  {platform:"tiktok", label:"TikTok", title:"Dobre i złe połączenia pielęgnacji na produktach YesStyle", word:"Połączenia pielęgnacji", views:"3 741", unit:"odtworzeń", url:"https://www.tiktok.com/@sloneczko284/video/7719496658379148566", art:"layers"},
+  {platform:"facebook", label:"Facebook", title:"Medicube czerwony słoiczek, EGF i NAD. Analiza składu", word:"Medicube pod lupą", views:"", unit:"", url:"https://facebook.com/reel/2133618923937748/", art:"jar"},
+  {platform:"facebook", label:"Facebook", title:"Brokatowa paletka MUGE LEEN na święta i karnawał", word:"Brokatowa paletka", views:"", unit:"", url:"https://facebook.com/reel/1817667716659350/", art:"palette"},
+  {platform:"facebook", label:"Facebook", title:"Arencia Vitamin C Booster Shot", word:"Witamina C", views:"", unit:"", url:"https://facebook.com/reel/1461514727056115/", art:"drop"},
+  {platform:"facebook", label:"Facebook", title:"Domowy rytuał henny na brwiach i rzęsach", word:"Domowy rytuał henny", views:"", unit:"", url:"https://facebook.com/reel/1944971363136626/", art:"brow"}
+];
+
+var ART = {
+  brow:'<svg viewBox="0 0 80 80" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="3" stroke-linecap="round"><path d="M8 44c14-16 34-22 56-14"/><path d="M14 54c12-12 30-17 48-11" opacity=".55"/><circle cx="62" cy="58" r="4" fill="rgba(255,255,255,.9)" stroke="none"/></svg>',
+  jar:'<svg viewBox="0 0 80 80" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="3" stroke-linecap="round"><rect x="18" y="14" width="44" height="10" rx="4"/><path d="M14 30h52l-4 34a6 6 0 0 1-6 5H24a6 6 0 0 1-6-5z"/><path d="M28 48c5-5 10 3 15 0s9 3 12 0" opacity=".6"/></svg>',
+  pencil:'<svg viewBox="0 0 80 80" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M52 10l18 18L34 64l-20 6 6-20z"/><path d="M44 18l18 18" opacity=".6"/></svg>',
+  drop:'<svg viewBox="0 0 80 80" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M40 8c12 16 22 28 22 42a22 22 0 1 1-44 0c0-14 10-26 22-42z"/><path d="M30 50a10 10 0 0 0 8 11" opacity=".6"/></svg>',
+  hand:'<svg viewBox="0 0 80 80" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="3" stroke-linecap="round"><rect x="20" y="26" width="40" height="44" rx="12"/><path d="M32 16c0-5 5-5 5-10M46 16c0-5 5-5 5-10" opacity=".7"/><path d="M32 48h16" opacity=".6"/></svg>',
+  layers:'<svg viewBox="0 0 80 80" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M40 10 72 26 40 42 8 26z"/><path d="M14 42l26 13 26-13" opacity=".65"/><path d="M14 56l26 13 26-13" opacity=".4"/></svg>',
+  palette:'<svg viewBox="0 0 80 80" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="3"><circle cx="40" cy="40" r="30"/><circle cx="28" cy="30" r="5" fill="rgba(255,255,255,.9)" stroke="none"/><circle cx="48" cy="26" r="5" fill="rgba(255,255,255,.65)" stroke="none"/><circle cx="56" cy="44" r="5" fill="rgba(255,255,255,.85)" stroke="none"/><circle cx="34" cy="52" r="5" fill="rgba(255,255,255,.5)" stroke="none"/></svg>'
+};
+
+var PLAY = '<span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20"/></svg></span>';
+
+var grid = document.getElementById("filmGrid");
+
+FILMS.forEach(function(f, i){
+  var card = document.createElement("article");
+  card.className = "film";
+  card.setAttribute("data-platform", f.platform);
+
+  var cover = document.createElement(f.embed ? "button" : "a");
+  cover.className = "cover c" + (i + 1);
+  cover.style.border = "0";
+  cover.style.font = "inherit";
+  cover.style.textAlign = "left";
+  cover.style.cursor = "pointer";
+  cover.style.width = "100%";
+  if (f.embed) {
+    cover.type = "button";
+    cover.setAttribute("aria-label", "Odtwórz film: " + f.title);
+  } else {
+    cover.href = f.url;
+    cover.target = "_blank";
+    cover.rel = "noopener";
+    cover.setAttribute("aria-label", "Otwórz film na platformie " + f.label + ": " + f.title);
+  }
+  cover.innerHTML =
+    '<span class="rank">' + (i + 1) + '</span>' +
+    '<span class="art" aria-hidden="true">' + ART[f.art] + '</span>' + PLAY +
+    '<span class="plat">' + f.label + '</span>' +
+    '<span class="word">' + f.word + '</span>';
+
+  if (f.embed) {
+    cover.addEventListener("click", function(){
+      var box = document.createElement("div");
+      box.className = "embed-box";
+      var frame = document.createElement("iframe");
+      frame.src = f.embed;
+      frame.title = "Film z Instagrama: " + f.title;
+      frame.setAttribute("sandbox", "allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox");
+      frame.setAttribute("referrerpolicy", "no-referrer");
+      frame.setAttribute("scrolling", "no");
+      frame.setAttribute("allowfullscreen", "");
+      box.appendChild(frame);
+      cover.replaceWith(box);
+    });
+  }
+
+  var body = document.createElement("div");
+  body.className = "film-body";
+  var viewsHtml = f.views
+    ? '<div class="views">' + f.views + ' <small>' + f.unit + '</small></div>'
+    : '<div class="views"><small>Film z Facebooka</small></div>';
+  body.innerHTML =
+    "<h3>" + f.title + "</h3>" + viewsHtml +
+    '<div class="film-links"><a class="watch" href="' + f.url + '" target="_blank" rel="noopener">Zobacz na ' +
+    (f.platform === "tiktok" ? "TikToku" : f.platform === "instagram" ? "Instagramie" : "Facebooku") +
+    ' <span aria-hidden="true">↗</span></a></div>';
+
+  card.appendChild(cover);
+  card.appendChild(body);
+  grid.appendChild(card);
+});
+
+var filterBtns = document.querySelectorAll(".filters button");
+filterBtns.forEach(function(btn){
+  btn.addEventListener("click", function(){
+    filterBtns.forEach(function(b){ b.setAttribute("aria-pressed", "false"); });
+    btn.setAttribute("aria-pressed", "true");
+    var f = btn.getAttribute("data-filter");
+    document.querySelectorAll(".film").forEach(function(card){
+      card.hidden = !(f === "all" || card.getAttribute("data-platform") === f);
+    });
+  });
+});
+</script>
+</body>
+</html>
