@@ -2,7 +2,7 @@
 
 Strona portfolio Joanny Kołek.
 
-Joanna tworzy filmy UGC po polsku o pielęgnacji, kosmetykach i ich składach. Pokazuje produkty w codziennym użyciu i mówi o nich szczerze, bez lania wody.
+Tworzę filmy UGC po polsku o pielęgnacji, kosmetykach i ich składach. Pokazuję produkty w codziennym użyciu i mówię o nich szczerze, bez lania wody.
 
 ## Kontakt
 
